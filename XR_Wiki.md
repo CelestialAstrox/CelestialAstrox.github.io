@@ -1,7 +1,6 @@
 layout: page
 title: "The XR Wiki"
-permalink: /XR-Wiki
-
+permalink: /xr
 # XR Wiki
 ## This is mainly an VR Wiki for all my VR needs
 
