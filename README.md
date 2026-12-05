@@ -8,4 +8,4 @@ This is just for fun and to help me write.
 
 Here look around some of my pages if they exist.
 
-1. [XR Wiki](/XR-Wiki)
+1. [XR Wiki](https://celestialastrox.github.io/XR-Wiki)
